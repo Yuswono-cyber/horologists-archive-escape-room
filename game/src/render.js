@@ -96,6 +96,26 @@ function floor(ctx) {
   ctx.restore();
 }
 
+function ambient(ctx) {
+  // Cold rain light from the window, and its faint pool on the boards.
+  const g = ctx.createRadialGradient(419, 220, 20, 419, 280, 470);
+  g.addColorStop(0, 'rgba(165, 195, 220, 0.11)');
+  g.addColorStop(1, 'rgba(165, 195, 220, 0)');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, 760, 700);
+  ctx.save();
+  ctx.translate(419, 612);
+  ctx.scale(1, 0.32);
+  const pool = ctx.createRadialGradient(0, 0, 8, 0, 0, 250);
+  pool.addColorStop(0, 'rgba(190, 210, 232, 0.1)');
+  pool.addColorStop(1, 'rgba(190, 210, 232, 0)');
+  ctx.fillStyle = pool;
+  ctx.beginPath();
+  ctx.arc(0, 0, 250, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+}
+
 function vignette(ctx) {
   const g = ctx.createRadialGradient(640, 380, 260, 640, 400, 820);
   g.addColorStop(0, 'rgba(0,0,0,0)');
@@ -503,8 +523,8 @@ function plant(ctx) {
 // ---- rug ---------------------------------------------------------------
 
 function rug(ctx) {
-  const cx = 646;
-  const cy = 668;
+  const cx = 630;
+  const cy = 676;
   ctx.save();
   ctx.beginPath();
   ctx.ellipse(cx, cy, 160, 34, 0, 0, Math.PI * 2);
@@ -675,6 +695,15 @@ function door(ctx, state) {
   }
 
   // The chain across the door, until the padlock opens.
+  if (state.flags.chainDown) {
+    ctx.strokeStyle = 'rgba(125, 128, 131, 0.8)';
+    ctx.lineWidth = 5;
+    for (let i = 0; i < 5; i++) {
+      ctx.beginPath();
+      ctx.ellipse(x + 60 + i * 16, y + h + 8 + (i % 2) * 5, 10, 5, i % 2 ? 0.6 : -0.6, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+  }
   if (!state.flags.chainDown) {
     ctx.strokeStyle = '#7d8083';
     ctx.lineWidth = 7;
@@ -738,6 +767,7 @@ export function drawScene(canvas, state) {
   ctx.clearRect(0, 0, W, H);
   wall(ctx);
   floor(ctx);
+  ambient(ctx);
   rug(ctx);
   windowPane(ctx);
   shelf(ctx);

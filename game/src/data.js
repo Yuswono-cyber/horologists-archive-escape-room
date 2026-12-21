@@ -36,7 +36,7 @@ export const HOTSPOTS = [
   { id: 'lamp', label: 'The desk lamp', x: 1104, y: 128, w: 88, h: 132 },
   { id: 'window', label: 'The narrow window', x: 368, y: 136, w: 102, h: 154 },
   { id: 'shelf', label: 'A shelf of jars', x: 348, y: 330, w: 112, h: 172 },
-  { id: 'rug', label: 'The worn rug', x: 496, y: 636, w: 300, h: 62 },
+  { id: 'rug', label: 'The worn rug', x: 480, y: 650, w: 300, h: 48 },
   { id: 'door', label: 'The steel door', x: 536, y: 196, w: 220, h: 456 },
   { id: 'padlock', label: 'A chained padlock', x: 596, y: 372, w: 84, h: 74 },
   { id: 'keypad', label: 'Electronic keypad', x: 676, y: 292, w: 74, h: 104 },

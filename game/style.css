@@ -208,7 +208,7 @@ button kbd { font: inherit; font-size: 10px; color: var(--muted); border: 1px so
   padding: 14px 20px;
   border-bottom: 1px solid var(--panel-edge);
 }
-.panel-head h2 { margin: 0; font-size: 20px; font-weight: normal; letter-spacing: 2px; color: var(--brass-hi); }
+.panel-head h2 { margin: 0; font-size: 22px; font-weight: normal; letter-spacing: 2px; color: #ffe3a3; }
 #panel-close { padding: 6px 10px; }
 #panel-close span { font-size: 10px; color: var(--muted); }
 #panel-body { padding: 20px; overflow: auto; }
@@ -222,17 +222,17 @@ button kbd { font: inherit; font-size: 10px; color: var(--muted); border: 1px so
   border-radius: 8px;
   background: #0f0d09;
   font-family: "Courier New", monospace;
-  font-size: 30px;
+  font-size: 34px;
   letter-spacing: 12px;
-  color: #9fe0a0;
+  color: #b6f0b6;
   text-shadow: 0 0 12px rgba(120, 220, 120, 0.55);
   min-height: 60px;
 }
 .keypad-keys { display: grid; grid-template-columns: repeat(3, 72px); gap: 10px; }
-.keypad-keys button { height: 58px; font-size: 20px; }
+.keypad-keys button { height: 58px; font-size: 21px; background: rgba(62, 50, 35, 0.95); }
 .keypad-keys button[data-key="clear"] { font-size: 13px; }
 .keypad-keys button[data-key="enter"] { grid-column: span 3; height: 46px; font-size: 14px; letter-spacing: 3px; }
-.keypad-note { font-size: 13px; line-height: 1.5; color: var(--muted); }
+.keypad-note { font-size: 15px; line-height: 1.55; color: #d3c2a2; }
 .keypad-note b { color: var(--brass-hi); font-weight: normal; }
 .keypad-feedback { margin-top: 10px; font-size: 13px; min-height: 18px; }
 .keypad-feedback.bad { color: var(--danger); }
@@ -270,7 +270,7 @@ button kbd { font: inherit; font-size: 10px; color: var(--muted); border: 1px so
 }
 .dial-btns { display: flex; gap: 10px; justify-content: center; margin-top: 16px; }
 .dial-btns button { min-width: 64px; }
-.dial-note { font-size: 13px; line-height: 1.6; color: var(--muted); }
+.dial-note { font-size: 15px; line-height: 1.6; color: #d3c2a2; }
 .dial-note b { color: var(--brass-hi); font-weight: normal; }
 .digit-row { display: flex; gap: 10px; margin: 14px 0; }
 .digit-cell {
@@ -284,7 +284,7 @@ button kbd { font: inherit; font-size: 10px; color: var(--muted); border: 1px so
 }
 
 /* safe / drawer / note panels */
-.prose { font-size: 15px; line-height: 1.65; color: var(--ink); max-width: 60ch; }
+.prose { font-size: 16px; line-height: 1.65; color: var(--ink); max-width: 60ch; }
 .prose p { margin: 0 0 12px; }
 .prose .meta { color: var(--muted); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
 .note-paper {
