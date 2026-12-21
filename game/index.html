@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1280, initial-scale=1">
+  <title>The Horologist's Archive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <canvas id="scene" width="1280" height="800" aria-label="A locked clockmaker's archive room"></canvas>
+
+    <header id="hud">
+      <div id="brand">
+        <span class="eyebrow">A one-room escape</span>
+        <h1>The Horologist's Archive</h1>
+      </div>
+      <div id="locks" aria-label="Door locks"></div>
+      <div id="timer" role="timer" aria-live="off">
+        <span class="label">Time left</span>
+        <span id="clock-text">10:00</span>
+      </div>
+      <div id="tools">
+        <button id="hint-btn" type="button" title="Hint (H)">Hint <kbd>H</kbd></button>
+        <button id="mute-btn" type="button" title="Sound (M)" aria-pressed="false">Sound on</button>
+        <button id="restart-btn" type="button" title="Restart (R)">Restart <kbd>R</kbd></button>
+      </div>
+    </header>
+
+    <div id="hotspots" aria-label="Things in the room"></div>
+
+    <footer id="inventory" aria-label="Inventory">
+      <span class="inv-label">Found</span>
+      <div id="inv-items"></div>
+      <span id="inv-count" class="inv-count">0 items</span>
+    </footer>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <div id="panel" hidden>
+      <div class="panel-card" role="dialog" aria-modal="true" aria-labelledby="panel-title">
+        <header class="panel-head">
+          <h2 id="panel-title"></h2>
+          <button id="panel-close" type="button" aria-label="Close">✕ <span>Esc</span></button>
+        </header>
+        <div id="panel-body"></div>
+      </div>
+    </div>
+
+    <div id="end" hidden>
+      <div class="end-card">
+        <p class="eyebrow" id="end-eyebrow">The door opens</p>
+        <h2 id="end-title">You escaped.</h2>
+        <dl id="end-stats"></dl>
+        <p id="end-score"></p>
+        <button id="again-btn" type="button">Play again</button>
+      </div>
+    </div>
+
+    <div id="hintcard" hidden>
+      <p class="eyebrow">Hint <span id="hint-tier"></span></p>
+      <p id="hint-text"></p>
+    </div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

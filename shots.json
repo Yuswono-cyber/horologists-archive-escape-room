@@ -1,0 +1,6 @@
+[
+  { "name": "1-room.jpg", "query": "?shot=room&hold=1" },
+  { "name": "2-keypad.jpg", "query": "?shot=keypad&hold=1" },
+  { "name": "3-strongbox.jpg", "query": "?shot=safe&hold=1" },
+  { "name": "4-escape.jpg", "query": "?shot=win&hold=1" }
+]

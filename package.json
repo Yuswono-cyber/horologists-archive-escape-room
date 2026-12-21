@@ -1,0 +1,13 @@
+{
+  "name": "the-horologists-archive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A one-room escape game: a clockmaker's archive with three locks on its steel door.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "serve": "node serve.ts",
+    "build": "mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts"
+  },
+  "license": "MIT"
+}
